@@ -1,4 +1,4 @@
-\# AI Final Project - Question 2
+\# Student & Customer Analytics
 
 \## Supervised Learning and Unsupervised Learning
 
@@ -124,7 +124,7 @@ The 100 additional rows are in `datasets/dataset_unsupervised_synthetic.csv`; `d
 
 ```text
 
-Question 2/
+Student & Customer Analytics/
 
 │
 

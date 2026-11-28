@@ -14,7 +14,7 @@ python3 -m venv --copies .venv-linux
 .venv-linux/bin/python3 app.py
 ```
 
-Buka alamat yang dicetak Gradio (biasanya `http://127.0.0.1:7860`). Pada PowerShell di `C:\AI\Question 1`, awali perintah Linux dengan `wsl --exec`; lingkungan `.venv-linux` yang sudah disiapkan tidak perlu dibuat atau diinstal ulang. Hentikan server dengan Ctrl+C. Python Windows di komputer ini belum dapat memuat DLL `scikit-learn` karena kebijakan sistem.
+Buka alamat yang dicetak Gradio (biasanya `http://127.0.0.1:7860`). Pada PowerShell di `C:\AI\SMS Spam Detector`, awali perintah Linux dengan `wsl --exec`; lingkungan `.venv-linux` yang sudah disiapkan tidak perlu dibuat atau diinstal ulang. Hentikan server dengan Ctrl+C. Python Windows di komputer ini belum dapat memuat DLL `scikit-learn` karena kebijakan sistem.
 
 Di halaman aplikasi, pilih **Bahasa tampilan** (Indonesia/English) dan **Bahasa SMS** secara terpisah, masukkan SMS (maksimal 2.000 karakter), lalu tekan **Periksa SMS** atau **Check SMS**. Bahasa tampilan langsung memperbarui seluruh teks dan disimpan di `localStorage` untuk kunjungan berikutnya; pilihan ini tidak mengubah bahasa SMS yang dianalisis oleh model. Penghitung karakter dan indikator proses membantu saat mengetik dan menunggu hasil. Badge **PESAN AMAN** berarti model memilih Ham; badge ini **bukan** jaminan bahwa isi SMS benar-benar aman.
 
