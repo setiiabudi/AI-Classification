@@ -24,7 +24,7 @@ Untuk menjalankan tes:
 .venv-linux/bin/python3 -m unittest discover -s tests -v
 ```
 
-Detail lingkungan dan dependensi: `docs/SETUP-LINUX.md`, `requirements.txt` (dependensi langsung), dan `requirements-linux.lock` (versi seluruh paket pada WSL). Berkas dataset dan model tidak disertakan dalam Git; langkah di atas untuk salinan proyek lokal yang masih memiliki berkas-berkas tersebut.
+Detail lingkungan dan dependensi: `docs/SETUP-LINUX.md`, `requirements.txt` (dependensi langsung), dan `requirements-linux.lock` (versi seluruh paket pada WSL). Berkas dataset dan model tersedia di repo ini untuk menjalankan aplikasi dan mengevaluasi hasil.
 
 ## Sumber data dan keputusan pelatihan
 
@@ -49,4 +49,4 @@ Hasil dari model dan split yang saat ini tersedia secara lokal (lihat JSON untuk
 
 Rincian kelas Indonesia pada SMS uji: recall **Normal 96,5%**, **Promo 87,5%**, **Penipuan 95,5%**. Kategori “Jenis belum diketahui” adalah pilihan ketika model jenis tidak cukup yakin, **bukan** kategori spam lain yang pernah dilatih. Nilai batas pilihannya diperoleh dari validasi pada data latih, dan persentase keyakinan yang belum terkalibrasi tidak ditampilkan ke pengguna.
 
-Data uji Inggris mencakup data uji lama yang hasilnya sudah pernah dilihat; peningkatan dari angka versi lama **tidak dapat diklaim sebagai bukti generalisasi yang belum pernah diuji**. Data uji Indonesia kecil dan berasal dari korpus tertentu; belum mewakili semua SMS Indonesia baru. Pemeriksaan asal, lisensi, dan informasi pribadi pada CSV/model masih diperlukan sebelum distribusi publik. Aplikasi, dataset, maupun model belum dipublikasikan.
+Data uji Inggris mencakup data uji lama yang hasilnya sudah pernah dilihat; peningkatan dari angka versi lama **tidak dapat diklaim sebagai bukti generalisasi yang belum pernah diuji**. Data uji Indonesia kecil dan berasal dari korpus tertentu; belum mewakili semua SMS Indonesia baru. Aplikasi, dataset, dan model tersedia di repo ini. Periksa asal, lisensi, dan informasi pribadi pada CSV/model sebelum mendistribusikannya kembali.
