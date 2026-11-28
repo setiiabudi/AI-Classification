@@ -1,0 +1,28 @@
+{
+  "original_source": "baseline_900/datasets/lecturer_original.csv",
+  "original_sha256": "49cafaa05855051717af18ca8be35328c8f9b0a0a2a78f6eac410c621df8995e",
+  "original_rows": 900,
+  "synthetic_rows": 100,
+  "combined_rows": 1000,
+  "seed": 2026,
+  "method": "Within age strata, empirical discrete age sampling and inverse-empirical-CDF interpolation of monthly spending; reject duplicate pairs",
+  "cohorts": [
+    {
+      "age_min": 18,
+      "age_max": 29,
+      "synthetic_rows": 34
+    },
+    {
+      "age_min": 30,
+      "age_max": 44,
+      "synthetic_rows": 33
+    },
+    {
+      "age_min": 45,
+      "age_max": 64,
+      "synthetic_rows": 33
+    }
+  ],
+  "synthetic_sha256": "ad9cf99ad0811a96a2b8a7f90c808b172a84f0d6edb54e9290b2fce8ac8ece56",
+  "combined_sha256": "fb957272d67916980c9e3fec26e8a4c1128567ac8dc795f655b95438cff9066d"
+}

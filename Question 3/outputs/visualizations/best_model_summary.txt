@@ -1,0 +1,9 @@
+BEST NEURAL NETWORK CONFIGURATION
+=================================
+Configuration: 3 Hidden Layers - 256 Neurons
+Architecture: (256, 256, 256)
+Accuracy: 0.9678
+Precision: 0.9616
+Recall: 0.9550
+F1-Score: 0.9581
+Training Time: 887.84 seconds

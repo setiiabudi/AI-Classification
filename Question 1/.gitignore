@@ -1,0 +1,20 @@
+# Local credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+.venv-linux/
+.pytest_cache/
+.gradio/
+
+# Dataset and derived artifacts: review provenance and privacy before publishing
+datasets/*.csv
+models/*.pkl
+models/*.json
+outputs/
